@@ -5,3 +5,6 @@ Welcome to the wiki-test wiki!
 # Same page heading
 
 some sub content
+
+## h2 heading
+with some sontent
